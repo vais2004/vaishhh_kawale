@@ -29,14 +29,15 @@ export default function App() {
                   About
                 </a>
               </li>
-              <li className="nav-item">
-                <a className="nav-link" href="#experience">
-                  Experience
-                </a>
-              </li>
+             
               <li className="nav-item">
                 <a className="nav-link" href="#education">
                   Education
+                </a>
+              </li>
+               <li className="nav-item">
+                <a className="nav-link" href="#experience">
+                  Experience
                 </a>
               </li>
               <li className="nav-item">
@@ -427,7 +428,7 @@ export default function App() {
   className="img-fluid"
   src="img/Screenshot 2026-12-04 162855.png"
   
-  alt="Vaishnavi Kawale"
+  alt="Workviyo"
 />
     <div className="card-body">
       <h5 className="card-title">Workviyo</h5>
