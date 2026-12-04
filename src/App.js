@@ -20,8 +20,18 @@ export default function App() {
           <div className="collapse navbar-collapse" id="navbarNav">
             <ul className="navbar-nav ms-auto">
               <li className="nav-item">
+                <a className="nav-link" href="#home">
+                  Home
+                </a>
+              </li>
+              <li className="nav-item">
                 <a className="nav-link" href="#about">
                   About
+                </a>
+              </li>
+              <li className="nav-item">
+                <a className="nav-link" href="#experience">
+                  Experience
                 </a>
               </li>
               <li className="nav-item">
@@ -50,19 +60,12 @@ export default function App() {
       </nav>
 
       {/* Header */}
-      <header className="bg-white py-5">
+      <header id="home" className="bg-white py-5">
         <div className="container">
           <div className="row align-items-center">
             <div className="col-md-6 order-md-1 text-center text-md-start">
               <h1 className="display-4">I'm Vaishnavi Kawale</h1>
-              <p className="lead text-muted">Full Stack MERN Developer | Fresher</p>
-              <a
-                href={`${process.env.PUBLIC_URL}/assets/Resume%20-%20VAISHNAVI%20H.%20KAWALE.pdf`}
-                download="vaishnavi_h_kawale_resume.pdf"
-                className="btn btn-outline-primary mb-2"
-              >
-                Download Resume
-              </a>
+              <p className="lead text-muted">Full Stack Developer</p>
             </div>
             <div className="col-md-6 order-md-2 d-flex justify-content-center justify-content-md-end">
               <div className="hero-img">
@@ -85,7 +88,7 @@ export default function App() {
 
       {/* About + Education */}
       <main>
-        <section className="py-5 bg-light">
+        <section id="about" className="py-5 bg-light">
           <div className="container">
             <div className="row g-4">
               <div className="col-md-6">
@@ -93,12 +96,14 @@ export default function App() {
                   <div className="card-body">
                     <h2 className="card-title mb-3">About Me</h2>
                     <p className="card-text text-muted">
-                      I am a B.Sc. student with a strong interest in web development, focused on building
-responsive web applications using the MERN stack. As a fresher, I have gained
-hands-on experience through project-based learning and personal projects. I enjoy
-creating practical, user-friendly applications and continuously improving my skills.
-I am eager to learn, grow as a developer, work collaboratively in team-based projects, and contribute
-to meaningful real-world solutions.
+                    I am a passionate Full Stack MERN Developer with a strong interest
+  in building responsive, user-friendly, and dynamic web applications.
+  I have hands-on experience working with React.js, JavaScript,
+  Node.js, Express.js, and MongoDB through projects and internship
+  experience. I enjoy developing practical solutions, learning new
+  technologies, solving problems, and continuously improving my
+  development skills. I am eager to take on new challenges and
+  contribute to real-world projects.
                     </p>
                   </div>
                 </div>
@@ -109,12 +114,35 @@ to meaningful real-world solutions.
                   <div className="card-body">
                     <h2 className="card-title mb-3">Education</h2>
                     <p className="card-text text-muted">
-  Bachelor of Science (B.Sc.) in Computer Science, 2022–2025.<br />
-  Rajarshi Shahu Arts, Science & Commerce College, Chhatrapati Sambhajinagar,
-  Maharashtra.
-</p>
+                    I completed my B.Sc. in Computer Science in 2025 from Rajarshi
+  Shahu Arts, Science, and Commerce College, Chhatrapati
+  Sambhajinagar, Maharashtra. I am currently pursuing M.Sc.
+  in Computer Science (First Year) at Arts, Science and Commerce
+  College, Badnapur, Jalna, and I recently appeared for my Semester I
+  examination in November–December 2026.
+                    </p>
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Experience */}
+        <section id="experience" className="py-5 bg-white">
+          <div className="container">
+            <h2 className="mb-4">Experience</h2>
+            <div className="card shadow-sm">
+              <div className="card-body">
+                <h5 className="card-title">Full Stack Developer Intern</h5>
+                <h6 className="text-muted">OceanSphere Datacore Software Systems Pvt. Ltd.</h6>
+                <p className="text-muted mb-3">September 2026 – Present</p>
+                <ul className="mb-0">
+                  <li>Working on full-stack web application development using the MERN stack.</li>
+                  <li>Building responsive user interfaces with React.js and Bootstrap.</li>
+                  <li>Working with REST API integration, backend functionality, and MongoDB database operations.</li>
+                  <li>Practicing debugging, problem-solving, and collaboration in a development environment.</li>
+                </ul>
               </div>
             </div>
           </div>
@@ -126,25 +154,23 @@ to meaningful real-world solutions.
             <h2 className="mb-3">Skills</h2>
             <ul className="list-group list-group-flush">
               <li className="list-group-item">
-        <strong>Frontend:</strong> React.js, JavaScript, HTML, CSS, 
-        Redux Toolkit, React Router, Bootstrap, Tailwind CSS
-      </li>
-
-      <li className="list-group-item">
-        <strong>Backend:</strong> Node.js, Express.js, REST APIs, JWT Authentication
-      </li>
-
-      <li className="list-group-item">
-        <strong>Database:</strong> MongoDB, Mongoose
-      </li>
-
-      <li className="list-group-item">
-        <strong>Tools:</strong> Git, GitHub, Postman, VS Code
-      </li>
-
-      <li className="list-group-item">
-        <strong>Deployment:</strong> Vercel, Netlify, Render
-      </li>
+                Frontend: HTML5, CSS3, JavaScript, React.js, Bootstrap, Tailwind CSS
+              </li>
+              <li className="list-group-item">
+                State Management & Routing: Redux Toolkit, React Redux, React Router
+              </li>
+              <li className="list-group-item">
+                Backend: Node.js, Express.js, REST APIs, JWT Authentication
+              </li>
+              <li className="list-group-item">
+                Database: MongoDB, Mongoose
+              </li>
+              <li className="list-group-item">
+                Version Control: Git, GitHub
+              </li>
+              <li className="list-group-item">
+                Tools & Platforms: VS Code, Postman, Chrome DevTools, Vercel, Netlify, Render
+              </li>
             </ul>
           </div>
         </section>
@@ -154,149 +180,7 @@ to meaningful real-world solutions.
           <div className="container">
             <h2 className="mb-4">Projects</h2>
             <div className="row g-4">
-
-          {/* Project 1 */}
-              <div className="col-md-6">
-                <div className="card h-100 shadow-sm">
-                  <img
-                    src="/img/Screenshot%202026-01-15%20214814.png"
-                    alt="MyStyleSpot"
-                    className="card-img-top"
-                  />
-                  <div className="card-body">
-                    <h5 className="card-title">Workviyo</h5>
-                    <hr />
-                    <div className="card-text text-muted">
-                      <strong>Features:</strong>
-                      <ul>
-                        <li>Project and task management with status tracking</li>
-          <li>Team and member assignment to projects</li>
-          <li>Task priority, due dates, and progress updates</li>
-          <li>Role-based access for better collaboration</li>
-          <li>Centralized dashboard for managing workflows</li>
-                      </ul>
-                    </div>
-                    <div className="mb-2">
-                      {/* --- Frontend Stack --- */}
-   <span className="badge bg-secondary">React</span>
-        <span className="badge bg-secondary ms-1">React Router</span>
-        <span className="badge bg-secondary ms-1">Redux Toolkit</span>
-        <span className="badge bg-secondary ms-1">React Redux</span>
-        <span className="badge bg-secondary ms-1">Bootstrap</span>
-        <span className="badge bg-secondary ms-1">React Toastify</span>
-
-                      {/* --- Backend Stack --- */}
-                      <span className="badge bg-secondary ms-1">Node.js</span>
-        <span className="badge bg-secondary ms-1">Express</span>
-        <span className="badge bg-secondary ms-1">MongoDB</span>
-        <span className="badge bg-secondary ms-1">Mongoose</span>
-        <span className="badge bg-secondary ms-1">JWT</span>
-        <span className="badge bg-secondary ms-1">dotenv</span>
-                    </div>
-                    <a
-                      href="https://workviyo-frontend.vercel.app/"
-                      className="btn btn-outline-success btn-sm me-2 mb-2"
-                      target="_blank"
-                    >
-                      🌐 View Demo
-                    </a>
-                    <a
-                      href="https://github.com/vais2004/workviyo-frontend"
-                      className="btn btn-outline-secondary btn-sm mb-2"
-                      target="_blank"
-                    >
-                      💻 Frontend
-                    </a>{" "}
-                    <a
-                      href="https://github.com/vais2004/Workviyo"
-                      className="btn btn-outline-secondary btn-sm mb-2"
-                      target="_blank"
-                    >
-                      ⚙️ Backend
-                    </a>
-                  </div>
-                </div>
-              </div>
-          
-             {/* Project MyStyleSpot */}
-              <div className="col-md-6">
-                <div className="card h-100 shadow-sm">
-                  <img
-                    src="\img\Screenshot 2025-10-22 195409.png"
-                    alt="MyStyleSpot"
-                    className="card-img-top"
-                  />
-                  <div className="card-body">
-                    <h5 className="card-title">Eatzyra</h5>
-                    <hr />
-                    <div className="card-text text-muted">
-                      <strong>Features:</strong>
-                      <ul>
-                        <li>Item browsing and filtering </li>
-                        <li>cart with remove from cart feature</li>
-                        <li>Order placement and management</li>
-                        <li>Address management with default selection</li>
-                        <li>
-                          Payment method selection and detailed order summaries
-                        </li>
-                      </ul>
-                    </div>
-                    <div className="mb-2">
-                      {/* --- Frontend Stack --- */}
-                      <span className="badge bg-secondary">React</span>
-                      <span className="badge bg-secondary ms-1">
-                        React Router
-                      </span>
-                      <span className="badge bg-secondary ms-1">Bootstrap</span>
-                      <span className="badge bg-secondary ms-1">
-                        React Bootstrap
-                      </span>
-                      <span className="badge bg-secondary ms-1">
-                        Bootstrap Icons
-                      </span>
-                      <span className="badge bg-secondary ms-1">
-                        Bootstrap Dark
-                      </span>
-                      <span className="badge bg-secondary ms-1">
-                        React Toastify
-                      </span>
-
-                      {/* --- Backend Stack --- */}
-                      <span className="badge bg-secondary ms-1">Node.js</span>
-                      <span className="badge bg-secondary ms-1">Express</span>
-                      <span className="badge bg-secondary ms-1">MongoDB</span>
-                      <span className="badge bg-secondary ms-1">Mongoose</span>
-                      <span className="badge bg-secondary ms-1">CORS</span>
-                      <span className="badge bg-secondary ms-1">JWT</span>
-                      <span className="badge bg-secondary ms-1">bcryptjs</span>
-                      <span className="badge bg-secondary ms-1">dotenv</span>
-                    </div>
-                    <a
-                      href="https://eatzyra-fofe.vercel.app/"
-                      className="btn btn-outline-success btn-sm me-2 mb-2"
-                      target="_blank"
-                    >
-                      🌐 View Demo
-                    </a>
-                    <a
-                      href="https://github.com/vais2004/Eatzyra"
-                      className="btn btn-outline-secondary btn-sm mb-2"
-                      target="_blank"
-                    >
-                      💻 Frontend
-                    </a>{" "}
-                    <a
-                      href="https://github.com/vais2004/Eatzyra-backend"
-                      className="btn btn-outline-secondary btn-sm mb-2"
-                      target="_blank"
-                    >
-                      ⚙️ Backend
-                    </a>
-                  </div>
-                </div>
-              </div>
-          
-              {/* Project 2 */}
+              {/* Project 1 */}
               <div className="col-md-6">
                 <div className="card h-100 shadow-sm">
                   <img
@@ -381,7 +265,7 @@ to meaningful real-world solutions.
                 </div>
               </div>
 
-              {/* Project 3 */}
+              {/* Project 2 */}
               <div className="col-md-6">
                 <div className="card h-100 shadow-sm">
                   <img
@@ -456,7 +340,159 @@ to meaningful real-world solutions.
                 </div>
               </div>
 
+              {/* Project 3 */}
+              <div className="col-md-6">
+                <div className="card h-100 shadow-sm">
+                  <img
+                    src="\img\Screenshot 2025-10-22 195409.png"
+                    alt="Eatzyra"
+                    className="card-img-top"
+                  />
+                  <div className="card-body">
+                    <h5 className="card-title">Eatzyra</h5>
+                    <hr />
+                    <div className="card-text text-muted">
+                      <strong>Features:</strong>
+                      <ul>
+                        <li>Item browsing and filtering </li>
+                        <li>cart with remove from cart feature</li>
+                        <li>Order placement and management</li>
+                        <li>Address management with default selection</li>
+                        <li>
+                          Payment method selection and detailed order summaries
+                        </li>
+                      </ul>
+                    </div>
+                    <div className="mb-2">
+                      {/* --- Frontend Stack --- */}
+                      <span className="badge bg-secondary">React</span>
+                      <span className="badge bg-secondary ms-1">
+                        React Router
+                      </span>
+                      <span className="badge bg-secondary ms-1">Bootstrap</span>
+                      <span className="badge bg-secondary ms-1">
+                        React Bootstrap
+                      </span>
+                      <span className="badge bg-secondary ms-1">
+                        Bootstrap Icons
+                      </span>
+                      <span className="badge bg-secondary ms-1">
+                        Bootstrap Dark
+                      </span>
+                      <span className="badge bg-secondary ms-1">
+                        React Toastify
+                      </span>
+
+                      {/* --- Backend Stack --- */}
+                      <span className="badge bg-secondary ms-1">Node.js</span>
+                      <span className="badge bg-secondary ms-1">Express</span>
+                      <span className="badge bg-secondary ms-1">MongoDB</span>
+                      <span className="badge bg-secondary ms-1">Mongoose</span>
+                      <span className="badge bg-secondary ms-1">CORS</span>
+                      <span className="badge bg-secondary ms-1">JWT</span>
+                      <span className="badge bg-secondary ms-1">bcryptjs</span>
+                      <span className="badge bg-secondary ms-1">dotenv</span>
+                    </div>
+                    <a
+                      href="https://eatzyra-fofe.vercel.app/"
+                      className="btn btn-outline-success btn-sm me-2 mb-2"
+                      target="_blank"
+                    >
+                      🌐 View Demo
+                    </a>
+                    <a
+                      href="https://github.com/vais2004/Eatzyra"
+                      className="btn btn-outline-secondary btn-sm mb-2"
+                      target="_blank"
+                    >
+                      💻 Frontend
+                    </a>{" "}
+                    <a
+                      href="https://github.com/vais2004/Eatzyra-backend"
+                      className="btn btn-outline-secondary btn-sm mb-2"
+                      target="_blank"
+                    >
+                      ⚙️ Backend
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              {/* Project 4 */}
+              
+{/* Project 4 */}
+<div className="col-md-6">
+  <div className="card h-100 shadow-sm">
+  <img
+  className="img-fluid"
+  src="img/Screenshot 2026-12-04 162855.png"
+  
+  alt="Vaishnavi Kawale"
+/>
+    <div className="card-body">
+      <h5 className="card-title">Workviyo</h5>
+      <hr />
+
+      <div className="card-text text-muted">
+        <strong>Features:</strong>
+        <ul>
+          <li>Project and task management</li>
+          <li>Team and member management</li>
+          <li>Task assignment and progress tracking</li>
+          <li>User authentication and protected application features</li>
+         <li>Centralized dashboard for managing workflows</li>
+        </ul>
+      </div>
+
+      <div className="mb-2">
+      <div className="mb-2">
+  <span className="badge bg-secondary">React</span>
+  <span className="badge bg-secondary ms-1">React Router</span>
+  <span className="badge bg-secondary ms-1">Redux Toolkit</span>
+  <span className="badge bg-secondary ms-1">React Redux</span>
+  <span className="badge bg-secondary ms-1">Bootstrap</span>
+  <span className="badge bg-secondary ms-1">React Toastify</span>
+  <span className="badge bg-secondary ms-1">Node.js</span>
+  <span className="badge bg-secondary ms-1">Express</span>
+  <span className="badge bg-secondary ms-1">MongoDB</span>
+  <span className="badge bg-secondary ms-1">Mongoose</span>
+  <span className="badge bg-secondary ms-1">JWT</span>
+  <span className="badge bg-secondary ms-1">dotenv</span>
+</div>
+      </div>
+
+      <a
+        href="https://workviyo-frontend.vercel.app/"
+        className="btn btn-outline-success btn-sm me-2 mb-2"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        🌐 View Demo
+      </a>
+
+      <a
+        href="https://github.com/vais2004/workviyo-frontend"
+        className="btn btn-outline-secondary btn-sm me-2 mb-2"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        💻 Frontend
+      </a>
+
+      <a
+        href="https://github.com/vais2004/Workviyo"
+        className="btn btn-outline-secondary btn-sm mb-2"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        ⚙️ Backend
+      </a>
+    </div>
+  </div>
+</div>
+
              
+  
             </div>
           </div>
         </section>
@@ -520,7 +556,7 @@ to meaningful real-world solutions.
       <footer className="bg-dark text-white py-3 text-center">
         <div className="container">
           <p className="mb-0">
-            &copy; 2025 Vaishnavi H. Kawale | All Rights Reserved
+            &copy; 2026 Vaishnavi H. Kawale | All Rights Reserved
           </p>
         </div>
       </footer>
