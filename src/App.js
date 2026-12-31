@@ -77,7 +77,8 @@ export default function App() {
                     margin: "2px",
                     padding: "3px",
                   }}
-                  src="img/15c65d6e-0664-4901-95f7-9ba56cbadb2b-1.jpg"
+                  //src="img/15c65d6e-0664-4901-95f7-9ba56cbadb2b-1.jpg"
+                  src="img/1b6b9ba6-7f35-498e-95c8-914ea8569d2a.png"
                   alt="Vaishnavi Kawale"
                 />
               </div>
